@@ -1,0 +1,12 @@
+target/
+**/*.rs.bk
+*.swp
+.DS_Store
+.idea/
+.vscode/
+*.dSYM
+# Binaries in examples and exercises (ignore everything except source code)
+**/examples/*
+!**/examples/*.rs
+**/exercises/*
+!**/exercises/*.rs
